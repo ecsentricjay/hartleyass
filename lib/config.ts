@@ -12,7 +12,7 @@ const siteConfig = {
 
   // ── SEO (fills <head> meta tags automatically) ──────────────
   seo: {
-    title:       "Spice Garden Birmingham | Burgers, Pizzas & Kebabs | Fast Delivery",
+    title:       "Hartley & Associates Legal",
     description: "Order online from Spice Garden Birmingham. Smash burgers, stone-baked pizzas and chargrilled kebabs delivered hot to your door in under 30 minutes.",
     keywords:    "takeaway Birmingham, burger delivery Birmingham, pizza Birmingham, kebab Birmingham, food delivery B19",
     ogImage:     "/og-image.jpg",
